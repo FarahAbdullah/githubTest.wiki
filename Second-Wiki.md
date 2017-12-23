@@ -1,1 +1,1 @@
-**# This is the second Wiki **
+# This is the second Wiki
